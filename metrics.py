@@ -4,7 +4,7 @@ import pandas as pd
 
 def render_sidebar(df: pd.DataFrame):
 
-    st.sidebar.title("🇮🇷 Iran Dashboard")
+    st.sidebar.title(" Iran Dashboard")
 
     transfers = len(df)
 
