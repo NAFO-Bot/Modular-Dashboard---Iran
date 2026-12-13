@@ -11,11 +11,11 @@ from sources import render_sources
 # --------------------------------------------------
 
 st.set_page_config(
-    page_title="Iranian Drone Proliferation Dashboard",
+    page_title="Iranian UAV Proliferation Dashboard",
     layout="wide"
 )
 
-st.title("🇮🇷 Iranian Drone Proliferation Dashboard")
+st.title(" Iranian Drone Proliferation Dashboard")
 st.caption(
     "Interactive Open-Source Intelligence Dashboard for the Documentation of Historical Iranian Uav Proliferation"
 )
@@ -70,11 +70,11 @@ render_sidebar(filtered)
 # --------------------------------------------------
 tab_globe, tab_network, tab_analysis, tab_data, tab_sources = st.tabs(
     [
-        "🌍 Globe",
-        "🕸 Network",
-        "📊 Analysis",
-        "📄 Data",
-        "📚 Sources"
+        " Globe",
+        " Network",
+        " Analysis",
+        " Data",
+        " Sources"
     ]
 )
 
@@ -115,5 +115,5 @@ with tab_data:
 with tab_sources:
     render_sources()
 st.caption(
-    "© 2026 Sagnik Nath • Iranian Drone Proliferation Dashboard • Open-Source Intelligence Visualization"
+    "© 2026 Sagnik Nath • Iranian Drone Proliferation Dashboard • Weapons Proliferation Visualization"
 )
