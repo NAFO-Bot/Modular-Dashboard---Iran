@@ -3,7 +3,7 @@ import streamlit as st
 
 def render_sources():
 
-    st.title("📚 Sources & Methodology")
+    st.title(" Sources & Methodology")
 
     st.markdown("""
 This dashboard visualizes historical transfers of Iranian unmanned aerial systems (UAS) using publicly available information.
@@ -39,10 +39,10 @@ It was published by CNAS and the project was headed by Molly Campbell. Records w
 
 ## Visualizations
 
-- 🌍 Interactive Globe
-- 🕸 Network Graph
-- 📊 Statistical Analysis
-- 📄 Dataset Explorer
+-  Interactive Globe
+-  Network Graph
+-  Statistical Analysis
+-  Dataset Explorer
 
 ---
 
