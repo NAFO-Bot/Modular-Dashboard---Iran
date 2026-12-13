@@ -4,7 +4,7 @@ import pandas as pd
 
 def render_analysis(df: pd.DataFrame):
 
-    st.header("📊 Analysis")
+    st.header(" Analysis")
 
     if df.empty:
         st.warning("No records found.")
