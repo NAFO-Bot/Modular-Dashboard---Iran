@@ -12,13 +12,12 @@ from sources import render_sources
 
 st.set_page_config(
     page_title="Iranian Drone Proliferation Dashboard",
-    page_icon="🇮🇷",
     layout="wide"
 )
 
 st.title("🇮🇷 Iranian Drone Proliferation Dashboard")
 st.caption(
-    "Interactive Open-Source Intelligence Dashboard for Historical Iranian UAV Proliferation"
+    "Interactive Open-Source Intelligence Dashboard for the Documentation of Historical Iranian Uav Proliferation"
 )
 
 # --------------------------------------------------
