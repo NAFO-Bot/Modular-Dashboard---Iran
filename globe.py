@@ -37,7 +37,7 @@ LINE_COLOURS = {
 
 def render_globe(df: pd.DataFrame):
 
-    st.subheader("🌍 Global Iranian Drone Proliferation")
+    st.subheader(" Global Iranian Drone Proliferation")
 
     render_dashboard_metrics(df)
 
